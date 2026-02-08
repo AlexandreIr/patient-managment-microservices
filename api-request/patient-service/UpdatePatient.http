@@ -1,0 +1,14 @@
+### PUT request to update the patient
+PUT http://localhost:4200/api/v1/patients/92dff5c1-675a-4c9d-84f8-c227deebbd4b
+Content-Type: application/json
+
+{
+  "firstName": "Fernando",
+  "lastName": "Torres",
+  "email": "ale@gmail.com",
+  "address": "Rua das torres Nº 20",
+  "dateOfBirth": "08/06/2001",
+  "gender": "M",
+  "phoneNumber": "2345678"
+}
+###

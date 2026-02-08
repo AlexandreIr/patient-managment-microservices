@@ -1,0 +1,15 @@
+### POST request to create a patient
+POST http://localhost:4200/api/v1/patients
+Content-Type: application/json
+
+{
+  "firstName": "Alexandre",
+  "lastName": "Fernandes",
+  "email": "ale@gmail.com",
+  "address": "Rua da Oliveiras Nº 10",
+  "dateOfBirth": "08/06/1996",
+  "gender": "M",
+  "phoneNumber": "12345689"
+}
+
+###

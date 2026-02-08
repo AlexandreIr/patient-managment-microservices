@@ -1,0 +1,4 @@
+### DELETE request to delete the patient
+DELETE http://localhost:4200/api/v1/patients/a5be84d7-a4d1-423b-9cbf-6929df7917db
+
+###
